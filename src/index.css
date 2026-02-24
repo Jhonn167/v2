@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-earth-50 text-earth-900 font-sans antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display tracking-tight text-nature-950;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-earth-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-nature-400 rounded-full border-2 border-earth-100;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-nature-600;
+}
+
+.clip-path-slant {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 8vw), 0 100%);
+}
+
+.clip-path-slant-reverse {
+  clip-path: polygon(0 8vw, 100% 0, 100% 100%, 0 100%);
+}
